@@ -1,3 +1,5 @@
+[立即打开在线回测工具](https://baiyan-ma-backtest.streamlit.app/)
+
 # 双均线量化策略回测工具
 
 使用 Streamlit 展示 A 股双均线策略的历史回测结果、交易记录与图表。可选使用 DeepSeek 生成回测结果解读。
